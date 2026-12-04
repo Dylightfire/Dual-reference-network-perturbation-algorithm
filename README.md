@@ -28,7 +28,7 @@ The classifier uses IGT_peak, Progressive, and T2D_peak. The gene list is `featu
 
 The script checks AUC and accuracy against the paper and exits with code 1 on a mismatch. Output is `ml/results/loo_metrics.csv`.
 
-Nested LOO (Table 1): HistGradientBoosting 0.955, XGBoost 0.920. Default settings (Fig. 6c): 0.971 and 0.922.
+Nested LOO (Fig. 7a): HistGradientBoosting 0.955, XGBoost 0.920. Default settings: HistGradientBoosting 0.971 (Fig. 7b) and XGBoost 0.922 (Fig. 7g).
 
 ## Data
 
